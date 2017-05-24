@@ -39,6 +39,11 @@ to activate the environment. Now, every dependency is loaded from "django-dev". 
 ```
 pip install Django
 ```
+and
+```
+pip install Pillow
+```
+to install support for ImageFields
 while the virtualenv is active. Django is now available until you deactivate the environment, using
 ```
 deactivate
