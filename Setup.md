@@ -8,6 +8,7 @@ Python 3
 pip
 virtualenv
 Django
+Pillow
 ```
 The virtualenv is mostly used to manage project dependencies separate from your other python dependencies, so it is optional, but should be used!
 
